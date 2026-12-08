@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Pradeep Challagulla, Computer Science and Engineering student.">
+  <title>Pradeep Challagulla | CSE Student & Developer</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#121a2e;--text:#eef2ff;--muted:#aab5d0;--accent:#7c9cff;--line:#263451}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(circle at 80% 0%,#1b2b50 0,transparent 32%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1050px,90%);margin:auto}
+    nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
+    .brand{font-weight:800;letter-spacing:.4px}.navlinks{display:flex;gap:22px;color:var(--muted);font-size:.94rem}
+    .hero{padding:90px 0 72px;display:grid;grid-template-columns:1.5fr .8fr;gap:35px;align-items:center}
+    .eyebrow{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.78rem}
+    h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.06;margin:14px 0}
+    .lead{font-size:1.15rem;color:var(--muted);max-width:650px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+    .btn{padding:11px 18px;border-radius:10px;background:var(--accent);color:#081126;font-weight:750}
+    .btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}
+    .profile{background:linear-gradient(145deg,#1c2a4a,#11192b);border:1px solid var(--line);border-radius:22px;padding:28px;text-align:center}
+    .avatar{width:112px;height:112px;margin:0 auto 15px;border-radius:50%;display:grid;place-items:center;background:#293d6c;color:#dce5ff;font-size:2.2rem;font-weight:800}
+    .profile p{color:var(--muted);margin:5px 0}
+    section{padding:44px 0}.section-title{font-size:1.8rem;margin:0 0 22px}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+    .card h3{margin:0 0 8px}.card p{color:var(--muted);margin:0}
+    .chips{display:flex;gap:9px;flex-wrap:wrap}.chip{background:#1d2a46;border:1px solid #304366;color:#dce5ff;border-radius:999px;padding:7px 12px;font-size:.9rem}
+    .meta{color:var(--accent);font-weight:650;font-size:.9rem;margin-bottom:8px}
+    .contact{display:flex;gap:12px;flex-wrap:wrap;color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.9rem}
+    @media(max-width:720px){.hero{grid-template-columns:1fr;padding:60px 0}.grid{grid-template-columns:1fr}.navlinks{gap:10px;font-size:.8rem}.brand{font-size:.9rem}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#">PRADEEP CHALLAGULLA</a>
+      <div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+    </nav>
+
+    <header class="hero">
+      <div>
+        <div class="eyebrow">Computer Science & Engineering</div>
+        <h1>Hi, I'm Pradeep<span style="color:var(--accent)">.</span></h1>
+        <p class="lead">A B.Tech CSE student interested in programming, software engineering and building practical technology projects. I'm looking for opportunities to learn, contribute and grow as a developer.</p>
+        <div class="actions">
+          <a class="btn" href="#projects">Explore my work</a>
+          <a class="btn secondary" href="mailto:pradeepchallagulla.vrsahe@gmail.com">Contact me</a>
+        </div>
+      </div>
+      <aside class="profile">
+        <div class="avatar">PC</div>
+        <h2 style="margin:5px 0">Pradeep Challagulla</h2>
+        <p>B.Tech — Computer Science and Engineering</p>
+        <p>Siddhartha Academy of Higher Education</p>
+        <p>Expected graduation: 2029</p>
+      </aside>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="card">
+          <p style="color:var(--muted);margin:0">I am a Computer Science and Engineering student with an academic focus on programming, software engineering and computer systems. I enjoy exploring ideas, strengthening my problem-solving skills and applying what I learn through projects. I am seeking a software development or computer science internship where I can contribute and gain practical engineering experience.</p>
+        </div>
+      </section>
+
+      <section id="education">
+        <h2 class="section-title">Education</h2>
+        <div class="card">
+          <div class="meta">2025 — 2029 (Expected)</div>
+          <h3>B.Tech — Computer Science and Engineering</h3>
+          <p>Siddhartha Academy of Higher Education</p>
+          <p style="margin-top:8px"><strong style="color:var(--text)">CGPA:</strong> 8.7</p>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="card">
+          <h3>Programming</h3><div class="chips" style="margin:10px 0 20px"><span class="chip">C</span><span class="chip">Java</span><span class="chip">Python</span></div>
+          <h3>Computer Science Fundamentals</h3><div class="chips" style="margin:10px 0 20px"><span class="chip">Data Structures & Algorithms</span><span class="chip">Operating Systems</span><span class="chip">Digital Logic Design</span></div>
+          <h3>Software Engineering</h3><div class="chips" style="margin-top:10px"><span class="chip">UML Modeling</span><span class="chip">Software Design</span><span class="chip">White-box Testing</span><span class="chip">Black-box Testing</span></div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2 class="section-title">Projects</h2>
+        <div class="grid">
+          <article class="card">
+            <div class="meta">Hardware-based study focus system</div>
+            <h3>No Phone Study Buddy</h3>
+            <p>Designed a study-focus device concept that detects phone removal using a laser and LDR setup, with GSM-based notification. Focused on hardware components and system wiring.</p>
+          </article>
+          <article class="card">
+            <div class="meta">Smart India Hackathon project</div>
+            <h3>Flood Prediction</h3>
+            <p>Worked on a flood-prediction project concept aimed at supporting early awareness of flood risk. Project details and implementation scope can be expanded to reflect the specific role.</p>
+          </article>
+          <article class="card">
+            <div class="meta">Self-development app concept</div>
+            <h3>Aura</h3>
+            <p>Developed the concept for an application centered on personal development and improving self-learning habits.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="coursework">
+        <h2 class="section-title">Relevant Coursework</h2>
+        <div class="chips">
+          <span class="chip">Programming Using C</span><span class="chip">Data Structures & Algorithms</span><span class="chip">Java Programming</span><span class="chip">Operating Systems</span><span class="chip">Digital Logic Design</span><span class="chip">Software Engineering</span>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2 class="section-title">Let's Connect</h2>
+        <div class="card">
+          <p style="color:var(--muted);margin-top:0">I'm interested in internships, project collaborations and opportunities to learn.</p>
+          <div class="contact">
+            <a href="mailto:pradeepchallagulla.vrsahe@gmail.com">✉ pradeepchallagulla.vrsahe@gmail.com</a>
+            <span>☎ +91 7569077520</span>
+            <span>⌖ Hyderabad, Telangana, India</span>
+          </div>
+          <p style="color:var(--muted);font-size:.9rem;margin:16px 0 0">Add your LinkedIn and GitHub profile links here before publishing.</p>
+        </div>
+      </section>
+    </main>
+    <footer>© <span id="year"></span> Pradeep Challagulla. Built with HTML and CSS.</footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
